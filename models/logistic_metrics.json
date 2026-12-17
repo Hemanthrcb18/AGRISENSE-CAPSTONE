@@ -1,0 +1,7 @@
+{
+    "model": "Logistic Regression",
+    "accuracy": 0.9727,
+    "precision_macro": 0.974,
+    "recall_macro": 0.9727,
+    "f1_macro": 0.9725
+}
